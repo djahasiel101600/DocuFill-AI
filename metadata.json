@@ -1,0 +1,7 @@
+{
+  "name": "DocuFill AI",
+  "description": "An advanced AI-powered document processing system that extracts data from images and auto-fills custom forms with confidence scoring and manual review workflows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
